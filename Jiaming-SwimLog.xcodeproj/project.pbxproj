@@ -1,0 +1,563 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		45E12E3030B8B8DD005D9D0E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 45E12E1730B8B8DC005D9D0E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 45E12E1E30B8B8DC005D9D0E;
+			remoteInfo = "Jiaming-SwimLog";
+		};
+		45E12E3A30B8B8DD005D9D0E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 45E12E1730B8B8DC005D9D0E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 45E12E1E30B8B8DC005D9D0E;
+			remoteInfo = "Jiaming-SwimLog";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		45E12E1F30B8B8DC005D9D0E /* Jiaming-SwimLog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Jiaming-SwimLog.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		45E12E2F30B8B8DD005D9D0E /* Jiaming-SwimLogTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Jiaming-SwimLogTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		45E12E3930B8B8DD005D9D0E /* Jiaming-SwimLogUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Jiaming-SwimLogUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		45E12E2130B8B8DC005D9D0E /* Jiaming-SwimLog */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Jiaming-SwimLog";
+			sourceTree = "<group>";
+		};
+		45E12E3230B8B8DD005D9D0E /* Jiaming-SwimLogTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Jiaming-SwimLogTests";
+			sourceTree = "<group>";
+		};
+		45E12E3C30B8B8DD005D9D0E /* Jiaming-SwimLogUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Jiaming-SwimLogUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		45E12E1C30B8B8DC005D9D0E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45E12E2C30B8B8DD005D9D0E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45E12E3630B8B8DD005D9D0E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		45E12E1630B8B8DC005D9D0E = {
+			isa = PBXGroup;
+			children = (
+				45E12E2130B8B8DC005D9D0E /* Jiaming-SwimLog */,
+				45E12E3230B8B8DD005D9D0E /* Jiaming-SwimLogTests */,
+				45E12E3C30B8B8DD005D9D0E /* Jiaming-SwimLogUITests */,
+				45E12E2030B8B8DC005D9D0E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		45E12E2030B8B8DC005D9D0E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				45E12E1F30B8B8DC005D9D0E /* Jiaming-SwimLog.app */,
+				45E12E2F30B8B8DD005D9D0E /* Jiaming-SwimLogTests.xctest */,
+				45E12E3930B8B8DD005D9D0E /* Jiaming-SwimLogUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		45E12E1E30B8B8DC005D9D0E /* Jiaming-SwimLog */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 45E12E4330B8B8DD005D9D0E /* Build configuration list for PBXNativeTarget "Jiaming-SwimLog" */;
+			buildPhases = (
+				45E12E1B30B8B8DC005D9D0E /* Sources */,
+				45E12E1C30B8B8DC005D9D0E /* Frameworks */,
+				45E12E1D30B8B8DC005D9D0E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				45E12E2130B8B8DC005D9D0E /* Jiaming-SwimLog */,
+			);
+			name = "Jiaming-SwimLog";
+			packageProductDependencies = (
+			);
+			productName = "Jiaming-SwimLog";
+			productReference = 45E12E1F30B8B8DC005D9D0E /* Jiaming-SwimLog.app */;
+			productType = "com.apple.product-type.application";
+		};
+		45E12E2E30B8B8DD005D9D0E /* Jiaming-SwimLogTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 45E12E4630B8B8DD005D9D0E /* Build configuration list for PBXNativeTarget "Jiaming-SwimLogTests" */;
+			buildPhases = (
+				45E12E2B30B8B8DD005D9D0E /* Sources */,
+				45E12E2C30B8B8DD005D9D0E /* Frameworks */,
+				45E12E2D30B8B8DD005D9D0E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				45E12E3130B8B8DD005D9D0E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				45E12E3230B8B8DD005D9D0E /* Jiaming-SwimLogTests */,
+			);
+			name = "Jiaming-SwimLogTests";
+			packageProductDependencies = (
+			);
+			productName = "Jiaming-SwimLogTests";
+			productReference = 45E12E2F30B8B8DD005D9D0E /* Jiaming-SwimLogTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		45E12E3830B8B8DD005D9D0E /* Jiaming-SwimLogUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 45E12E4930B8B8DD005D9D0E /* Build configuration list for PBXNativeTarget "Jiaming-SwimLogUITests" */;
+			buildPhases = (
+				45E12E3530B8B8DD005D9D0E /* Sources */,
+				45E12E3630B8B8DD005D9D0E /* Frameworks */,
+				45E12E3730B8B8DD005D9D0E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				45E12E3B30B8B8DD005D9D0E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				45E12E3C30B8B8DD005D9D0E /* Jiaming-SwimLogUITests */,
+			);
+			name = "Jiaming-SwimLogUITests";
+			packageProductDependencies = (
+			);
+			productName = "Jiaming-SwimLogUITests";
+			productReference = 45E12E3930B8B8DD005D9D0E /* Jiaming-SwimLogUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		45E12E1730B8B8DC005D9D0E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					45E12E1E30B8B8DC005D9D0E = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					45E12E2E30B8B8DD005D9D0E = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 45E12E1E30B8B8DC005D9D0E;
+					};
+					45E12E3830B8B8DD005D9D0E = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 45E12E1E30B8B8DC005D9D0E;
+					};
+				};
+			};
+			buildConfigurationList = 45E12E1A30B8B8DC005D9D0E /* Build configuration list for PBXProject "Jiaming-SwimLog" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 45E12E1630B8B8DC005D9D0E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 45E12E2030B8B8DC005D9D0E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				45E12E1E30B8B8DC005D9D0E /* Jiaming-SwimLog */,
+				45E12E2E30B8B8DD005D9D0E /* Jiaming-SwimLogTests */,
+				45E12E3830B8B8DD005D9D0E /* Jiaming-SwimLogUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		45E12E1D30B8B8DC005D9D0E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45E12E2D30B8B8DD005D9D0E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45E12E3730B8B8DD005D9D0E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		45E12E1B30B8B8DC005D9D0E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45E12E2B30B8B8DD005D9D0E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45E12E3530B8B8DD005D9D0E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		45E12E3130B8B8DD005D9D0E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 45E12E1E30B8B8DC005D9D0E /* Jiaming-SwimLog */;
+			targetProxy = 45E12E3030B8B8DD005D9D0E /* PBXContainerItemProxy */;
+		};
+		45E12E3B30B8B8DD005D9D0E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 45E12E1E30B8B8DC005D9D0E /* Jiaming-SwimLog */;
+			targetProxy = 45E12E3A30B8B8DD005D9D0E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		45E12E4130B8B8DD005D9D0E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		45E12E4230B8B8DD005D9D0E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		45E12E4430B8B8DD005D9D0E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Jiaming-SwimLog/Preview Content\"";
+				DEVELOPMENT_TEAM = KYMH3ZMS48;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jiaming.Jiaming-SwimLog";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		45E12E4530B8B8DD005D9D0E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Jiaming-SwimLog/Preview Content\"";
+				DEVELOPMENT_TEAM = KYMH3ZMS48;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jiaming.Jiaming-SwimLog";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		45E12E4730B8B8DD005D9D0E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KYMH3ZMS48;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jiaming.Jiaming-SwimLogTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Jiaming-SwimLog.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Jiaming-SwimLog";
+			};
+			name = Debug;
+		};
+		45E12E4830B8B8DD005D9D0E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KYMH3ZMS48;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jiaming.Jiaming-SwimLogTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Jiaming-SwimLog.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Jiaming-SwimLog";
+			};
+			name = Release;
+		};
+		45E12E4A30B8B8DD005D9D0E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KYMH3ZMS48;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jiaming.Jiaming-SwimLogUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Jiaming-SwimLog";
+			};
+			name = Debug;
+		};
+		45E12E4B30B8B8DD005D9D0E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KYMH3ZMS48;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jiaming.Jiaming-SwimLogUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Jiaming-SwimLog";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		45E12E1A30B8B8DC005D9D0E /* Build configuration list for PBXProject "Jiaming-SwimLog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				45E12E4130B8B8DD005D9D0E /* Debug */,
+				45E12E4230B8B8DD005D9D0E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		45E12E4330B8B8DD005D9D0E /* Build configuration list for PBXNativeTarget "Jiaming-SwimLog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				45E12E4430B8B8DD005D9D0E /* Debug */,
+				45E12E4530B8B8DD005D9D0E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		45E12E4630B8B8DD005D9D0E /* Build configuration list for PBXNativeTarget "Jiaming-SwimLogTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				45E12E4730B8B8DD005D9D0E /* Debug */,
+				45E12E4830B8B8DD005D9D0E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		45E12E4930B8B8DD005D9D0E /* Build configuration list for PBXNativeTarget "Jiaming-SwimLogUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				45E12E4A30B8B8DD005D9D0E /* Debug */,
+				45E12E4B30B8B8DD005D9D0E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 45E12E1730B8B8DC005D9D0E /* Project object */;
+}
