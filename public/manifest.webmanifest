@@ -1,0 +1,21 @@
+{
+  "name": "Jiaming's SwimLog",
+  "short_name": "SwimLog",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1828",
+  "theme_color": "#0b1828",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
