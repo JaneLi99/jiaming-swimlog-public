@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.zip
+export.xml
+*backup.json
+.DS_Store
