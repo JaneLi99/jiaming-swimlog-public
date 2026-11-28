@@ -3,6 +3,7 @@ import Foundation
 
 struct SwimmingCalendarView: View {
     let workouts: [SwimmingWorkout]
+    let theme: StickerTheme
     @State private var month = Date()
     @State private var selectedDay: Date? = nil
     private var calendar: Calendar { .current }
@@ -27,7 +28,7 @@ struct SwimmingCalendarView: View {
             HStack {
                 Text("Swimming calendar").font(.headline)
                 Spacer()
-                Image(systemName: "calendar").foregroundStyle(.cyan)
+                Image(systemName: "calendar").foregroundStyle(theme.accentColor)
             }
             HStack {
                 monthButton(-1, icon: "chevron.left")
@@ -48,10 +49,10 @@ struct SwimmingCalendarView: View {
                 }
             }
             HStack(spacing: 5) {
-                Image(systemName: "figure.pool.swim").foregroundStyle(.cyan)
+                Image(systemName: "figure.pool.swim").foregroundStyle(theme.accentColor)
                 Text("Swimming day").foregroundStyle(.secondary)
                 Spacer()
-                Text("\(activeDays) active days").foregroundStyle(.cyan).fontWeight(.semibold)
+                Text("\(activeDays) active days").foregroundStyle(theme.accentColor).fontWeight(.semibold)
             }.font(.caption)
             if let selectedDay {
                 Divider()
@@ -59,7 +60,8 @@ struct SwimmingCalendarView: View {
             }
         }
         .padding(14)
-        .background(.thinMaterial, in: RoundedRectangle(cornerRadius: 20))
+        .foregroundStyle(theme.textColor)
+        .background(theme.cardColor, in: RoundedRectangle(cornerRadius: 20))
     }
     
     private func monthButton(_ step: Int, icon: String) -> some View {
@@ -90,13 +92,13 @@ struct SwimmingCalendarView: View {
                     .font(.system(size: 11, weight: .semibold))
                     .opacity(active ? 1 : 0)
             }
-            .foregroundStyle(active ? Color.cyan : Color.primary)
+            .foregroundStyle(active ? theme.accentColor : theme.textColor)
             .frame(maxWidth: .infinity)
             .frame(height: 46)
-            .background(active ? Color.cyan.opacity(0.18) : Color.clear, in: RoundedRectangle(cornerRadius: 10))
+            .background(active ? theme.accentColor.opacity(0.14) : Color.clear, in: RoundedRectangle(cornerRadius: 10))
             .overlay {
                 RoundedRectangle(cornerRadius: 10)
-                    .strokeBorder(selected ? Color.cyan : (today ? Color.secondary.opacity(0.5) : Color.clear), lineWidth: selected ? 2 : 1)
+                    .strokeBorder(selected ? theme.accentColor : (today ? theme.textColor.opacity(0.5) : Color.clear), lineWidth: selected ? 2 : 1)
             }
         }
         buttonStyle(.plain)
@@ -114,7 +116,7 @@ struct SwimmingCalendarView: View {
                 Text("\(sessions.count) swimming \(sessions.count == 1 ? "session" : "sessions")").font(.caption).foregroundStyle(.secondary)
                 HStack(alignment: .top) {
                     detail("Distance", distanceText(stats.distance > 0 ? stats.distance : nil))
-                    detail("Duration", calendarDurationText(stats.duration))
+                    detail("Duration", durationText(stats.duration))
                     detail("Pace / 100m", clockText(stats.pace))
                 }
                 if sessions.count > 1 {
@@ -123,7 +125,7 @@ struct SwimmingCalendarView: View {
                             Text(swim.date.formatted(date: .omitted, time: .shortened))
                             Spacer()
                             Text(distanceText(swim.distance > 0 ? swim.distance : nil))
-                            Text(calendarDurationText(swim.duration))
+                            Text(durationText(swim.duration))
                         }.font(.caption).foregroundStyle(.secondary)
                     }
                 }
@@ -136,10 +138,5 @@ struct SwimmingCalendarView: View {
             Text(title).font(.caption2).foregroundStyle(.secondary)
             Text(value).font(.subheadline.bold()).lineLimit(1).minimumScaleFactor(0.65)
         }.frame(maxWidth: .infinity, alignment: .leading)
-    }
-    private func calendarDurationText(_ seconds: Double) -> String {
-        guard seconds.isFinite, seconds >= 0, seconds < Double(Int.max) else { return "—" }
-        let n = Int(seconds.rounded())
-        return n >= 3600 ? String(format: "%d:%02d:%02d", n / 3600, n / 60 % 60, n % 60) : String(format: "%d:%02d", n / 60, n % 60)
     }
 }

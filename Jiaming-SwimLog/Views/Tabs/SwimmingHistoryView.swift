@@ -4,12 +4,13 @@ import Foundation
 struct SwimmingHistoryView: View {
     let workouts: [SwimmingWorkout]
     let isDemo: Bool
+    let theme: StickerTheme
     @Environment(\.calendar) private var calendar
     @State private var expandedMonth: Date?
 
-    private let cocoa = Color(red: 0.30, green: 0.16, blue: 0.11)
-    private let cream = Color(red: 1, green: 0.97, blue: 0.92)
-    private let poolBlue = Color(red: 0.18, green: 0.58, blue: 0.84)
+    private var cocoa: Color { theme.textColor }
+    private var cream: Color { theme.cardColor }
+    private var poolBlue: Color { theme.accentColor }
 
     private struct MonthGroup {
         let month: Date
@@ -31,12 +32,12 @@ struct SwimmingHistoryView: View {
                 if isDemo {
                     Label("Sample data only", systemImage: "info.circle")
                         .font(.caption)
-                        .foregroundStyle(cocoa)
+                        .foregroundStyle(theme.headingColor)
                 }
 
                 Label("Swim records", systemImage: "calendar")
                     .font(.system(.title2, design: .rounded, weight: .bold))
-                    .foregroundStyle(cocoa)
+                    .foregroundStyle(theme.headingColor)
 
                 if workouts.isEmpty {
                     VStack(spacing: 10) {
@@ -89,16 +90,17 @@ struct SwimmingHistoryView: View {
             VStack(alignment: .leading, spacing: 6) {
                 Text("Swim history")
                     .font(.system(.largeTitle, design: .rounded, weight: .heavy))
-                    .foregroundStyle(cocoa)
+                    .foregroundStyle(theme.headingColor)
                 Text("Every swim is a step forward.")
                     .font(.subheadline)
-                    .foregroundStyle(cocoa.opacity(0.8))
+                    .foregroundStyle(theme.headingColor)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
-            Image("Character08")
+
+            Image(theme.header)
                 .resizable()
                 .scaledToFit()
-                .frame(maxWidth: 150)
+                .frame(width: 110, height: 120)
                 .accessibilityHidden(true)
         }
         .frame(minHeight: 150)
@@ -128,15 +130,10 @@ struct SwimmingHistoryView: View {
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
 
-                Image(sticker(for: workout))
-                    .resizable()
-                    .scaledToFit()
-                    .frame(width: 64, height: 64)
-                    .accessibilityHidden(true)
             }
 
             LazyVGrid(columns: [GridItem(.adaptive(minimum: 115), alignment: .leading)], alignment: .leading, spacing: 10) {
-                metric("Duration", duration(workout.duration), "clock")
+                metric("Duration", durationText(workout.duration), "clock")
                 metric("Pace / 100 m", clockText(workout.pace), "timer")
                 metric("Active calories", workout.calories.map { $0.formatted(.number.precision(.fractionLength(0))) + " kcal" } ?? "—", "flame")
                 metric("Strokes", workout.strokes.map { $0.formatted(.number.precision(.fractionLength(0))) } ?? "—", "water.waves")
@@ -146,11 +143,6 @@ struct SwimmingHistoryView: View {
         .background(cream, in: RoundedRectangle(cornerRadius: 20))
         .overlay(RoundedRectangle(cornerRadius: 20).strokeBorder(.white, lineWidth: 1))
         .shadow(color: cocoa.opacity(0.08), radius: 5, y: 3)
-    }
-
-    private func sticker(for workout: SwimmingWorkout) -> String {
-        let stickers = ["Character22", "Character25", "Character10", "Character24"]
-        return stickers[calendar.component(.day, from: workout.date) % stickers.count]
     }
 
     private func metric(_ label: String, _ value: String, _ icon: String) -> some View {
@@ -163,10 +155,5 @@ struct SwimmingHistoryView: View {
         }
     }
 
-    private func duration(_ seconds: Double) -> String {
-        guard seconds.isFinite, seconds >= 0, let n = Int(exactly: seconds.rounded()) else { return "—" }
-        if n >= 3600 { return String(format: "%lld:%02lld:%02lld", Int64(n / 3600), Int64(n % 3600 / 60), Int64(n % 60)) }
-        return String(format: "%lld:%02lld", Int64(n / 60), Int64(n % 60))
-    }
 }
 
