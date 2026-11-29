@@ -8,7 +8,7 @@ A personal iOS app for viewing swimming workouts from Apple Health. SwimLog uses
 - **Swim journey:** Compare your lifetime distance with illustrated Toronto–Beijing, Toronto–Ottawa, and Toronto–Muncie routes. Tap the map to zoom and pan. Each completed crossing starts a return leg; the marker is an approximate illustration, not a real swimming route.
 - **History:** Expand a month to view individual workouts, including recorded distance, duration, pace, calories, and strokes when available.
 - **Progress:** View lifetime records and monthly charts for distance, average pace, and swim count. Charts show six months by default and can expand to twelve.
-- **Settings:** Choose between the Lulu & Lumei and Jiaming’s Style themes, connect or refresh Apple Health, or explore using sample data.
+- **Settings:** Choose between the Cartoon and Author's own Style themes, connect or refresh Apple Health, or explore using sample data.
 
 ## Requirements
 
