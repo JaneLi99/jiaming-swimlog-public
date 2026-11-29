@@ -4,3 +4,6 @@ dist/
 export.xml
 *backup.json
 .DS_Store
+xcuserdata/
+DerivedData/
+*.xcuserstate
