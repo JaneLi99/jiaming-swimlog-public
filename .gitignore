@@ -7,3 +7,8 @@ export.xml
 xcuserdata/
 DerivedData/
 *.xcuserstate
+
+# Personal artwork stays local.
+Jiaming-SwimLog/Assets.xcassets/**/*.png
+Jiaming-SwimLog/Assets.xcassets/**/*.jpg
+Jiaming-SwimLog/Assets.xcassets/**/*.jpeg

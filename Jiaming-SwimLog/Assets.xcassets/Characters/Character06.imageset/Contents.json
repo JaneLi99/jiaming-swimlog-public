@@ -1,1 +1,12 @@
-{"images":[{"filename":"Character06.png","idiom":"universal"}],"info":{"author":"xcode","version":1}}
+{
+  "images": [
+    {
+      "filename": "Character06.png",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

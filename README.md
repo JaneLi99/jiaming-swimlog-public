@@ -16,6 +16,10 @@ A personal iOS app for viewing swimming workouts from Apple Health. SwimLog uses
 - An iPhone running iOS 18.2 or later for Apple Health data. A simulator can be used to explore the app with sample data.
 - An Apple developer account and a signing team configured in Xcode for running on your own device. HealthKit access also requires the appropriate entitlement and provisioning setup.
 
+## Artwork
+
+Image files in the asset catalog are kept locally and excluded from Git. The asset catalog metadata refers to these files, so a fresh checkout needs compatible images placed at the paths named in each `Contents.json` before building. Keep a separate private backup of your artwork.
+
 ## Run the app
 
 1. Open `Jiaming-SwimLog.xcodeproj` in Xcode.
